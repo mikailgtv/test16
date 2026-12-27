@@ -1,0 +1,25 @@
+EMBERWATCH PHASE 10.5 — PARTIAL REPORT
+Environment: headless Chromium (Playwright 1.49.1), Linux, Node 20.20.2.
+
+PASS (verified in running build)
+- Build: npm run build succeeds.
+- Load: no console errors, no page errors (smoke.cjs).
+- Test Mode start: wood/stone/food/coins = 1,000,000 (smoke.cjs).
+- Day/night cycle: 720 s per day; measured 0.1672 h / 5 s vs 0.1667 expected (smoke.cjs).
+- Blacksmith: workshop click opens shop; standalone weapon-bar slot removed (smith.cjs, screenshots/blacksmith-shop.png).
+
+CODE CHANGED, NOT VERIFIED IN-GAME
+- Gandalf daytime regeneration (patched; not measured in play).
+- Gandalf two-day resurrection timer (patched; not measured in play).
+
+NOT DONE
+- Req 2, 3, 4 (weapon hands, short/long attacks, Stormforged Hammer)
+- Req 5 (unified walls and gates)
+- Req 6 (raid leader retreat)
+- Req 8 (dynamic shadows)
+- Req 9 (character animation)
+- Req 10 white robes
+- Req 11 remaining dev tools
+- Req 12 visuals
+- Req 13 audio verification
+- Req 14/15 full acceptance suite and screenshot set
